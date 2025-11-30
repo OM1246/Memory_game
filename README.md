@@ -74,8 +74,12 @@
 ### Main Game Interface
 *Featuring glassmorphic design, gradient backgrounds, and smooth animations*
 
+![Main Game Interface](screenshots/home.jpeg)
+
 ### Settings Panel
 *Customize difficulty and choose from 4 beautiful themes*
+
+![Settings Panel](screenshots/settings.jpeg)
 
 ### High Scores Leaderboard
 *Track your best performances across all difficulty levels*
